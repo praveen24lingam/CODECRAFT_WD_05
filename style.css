@@ -1,0 +1,70 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#0077ff,#00c6ff);
+}
+
+.weather-app{
+    background:#fff;
+    padding:30px;
+    border-radius:16px;
+    width:350px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.weather-app h1{
+    margin-bottom:20px;
+    color:#0077ff;
+}
+
+.search{
+    display:flex;
+    margin-bottom:20px;
+}
+
+.search input{
+    flex:1;
+    padding:10px;
+    border-radius:8px 0 0 8px;
+    border:1px solid #ccc;
+    outline:none;
+}
+
+.search button{
+    padding:10px;
+    border:none;
+    background:#0077ff;
+    color:#fff;
+    border-radius:0 8px 8px 0;
+    cursor:pointer;
+}
+
+.search button:hover{
+    background:#005fcc;
+}
+
+.weather-result h2{
+    margin-bottom:10px;
+    color:#333;
+}
+
+.weather-result p{
+    margin:5px 0;
+    color:#555;
+}
+
+.note{
+    margin-top:15px;
+    font-size:12px;
+    color:#999;
+}
